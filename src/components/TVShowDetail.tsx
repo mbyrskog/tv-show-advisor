@@ -1,5 +1,4 @@
-import { Box, Typography, Stack } from "@mui/material";
-import { FiveStarRating } from "./FiveStarRating";
+import { Box, Rating, Typography, Stack } from "@mui/material";
 import { TVShow } from "../types/tvShow";
 
 interface TVShowDetailProps {
@@ -18,7 +17,7 @@ export const TVShowDetail = ({ tvShow }: TVShowDetailProps) => {
       <Stack direction="row" spacing={1} sx={{ mb: 2 }}>
         {hasRating ? (
           <>
-            <FiveStarRating rating={rating} />
+            <Rating value={rating} precision={0.5} readOnly />
             <Typography variant="body1" color="text.secondary">
               {rating.toFixed(1)}/5
             </Typography>

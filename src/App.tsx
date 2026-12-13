@@ -43,7 +43,6 @@ export const App = () => {
         display: "flex",
         flexDirection: "column",
         background: backgroundStyle,
-        color: "white",
         p: 2,
       }}
     >
